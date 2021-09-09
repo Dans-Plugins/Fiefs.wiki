@@ -1,7 +1,7 @@
 # Fiefs Wiki
 ## Useful Links For Server Owners and Players
 - [What is Fiefs?](https://github.com/dmccoystephenson/Fiefs/wiki/What-is-this%3F)
-- [User Guide](https://github.com/dmccoystephenson/Fiefs/wiki/Guide) (coming soon)
+- [User Guide](https://github.com/dmccoystephenson/Fiefs/wiki/Guide)
 - [List of Commands](https://github.com/dmccoystephenson/Fiefs/wiki/Commands) (coming soon)
 - [FAQ (coming soon)](https://github.com/dmccoystephenson/Fiefs/wiki/FAQ) (coming soon)
 - [Major Version Changes](https://github.com/dmccoystephenson/Fiefs/wiki/Major-Version-Changes) (coming soon)
