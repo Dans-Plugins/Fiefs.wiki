@@ -17,4 +17,4 @@
 Please fill out a bug report [here](https://github.com/dmccoystephenson/Fiefs/issues?q=is%3Aissue+is%3Aopen+label%3Abug).
 
 ## bStats
-This plugin doesn't have a bStats page yet.
+You can find the bStats page for this plugin [here](https://bstats.org/plugin/bukkit/Fiefs/12743).
