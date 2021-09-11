@@ -1,6 +1,12 @@
 # Medieval Factions Requirement
 Fiefs is an add-on plugin for Medieval Factions. In order to use many of the features of Fiefs, you will need to be a member of a faction.
 
+# Viewing Plugin Info
+You can view the plugin info by typing /fi.
+
+# Help Command
+You can view a list of helpful commands by typing /fi help.
+
 # Listing Fiefs
 You can list the fiefs of your faction by typing /fi list.
 
